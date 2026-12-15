@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="250" viewBox="0 0 940 250" fill="none">
+  <defs>
+    <linearGradient id="graphite" x1="0" y1="0" x2="940" y2="250" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#292929"/>
+      <stop offset="1" stop-color="#171717"/>
+    </linearGradient>
+  </defs>
+  <!-- macOS-inspired assistant window -->
+  <rect x="14" y="12" width="912" height="226" rx="22" fill="url(#graphite)" stroke="#E8E6DF" stroke-opacity=".22"/>
+  <path d="M15 64H925" stroke="#E8E6DF" stroke-opacity=".16"/>
+  <circle cx="43" cy="38" r="6" fill="#777773"/>
+  <circle cx="65" cy="38" r="6" fill="#999992"/>
+  <circle cx="87" cy="38" r="6" fill="#C5C4BC"/>
+  <text x="470" y="43" text-anchor="middle" fill="#D5D4CE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">GPT-6 Luna</text>
+
+  <!-- Monochrome adaptation of the ChatGPT logo from Wikimedia Commons:
+       https://commons.wikimedia.org/wiki/File:ChatGPT_logo.svg -->
+  <g transform="translate(48 87)">
+    <rect width="64" height="64" rx="18" fill="#444440" stroke="#777770"/>
+    <g transform="translate(-1.5 -1.5) scale(.027)" fill="#F2F0E8">
+      <path id="chatgpt-mark" d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z"/>
+      <use href="#chatgpt-mark" transform="rotate(60 1203 1203)"/>
+      <use href="#chatgpt-mark" transform="rotate(120 1203 1203)"/>
+      <use href="#chatgpt-mark" transform="rotate(180 1203 1203)"/>
+      <use href="#chatgpt-mark" transform="rotate(240 1203 1203)"/>
+      <use href="#chatgpt-mark" transform="rotate(300 1203 1203)"/>
+    </g>
+  </g>
+
+  <text x="142" y="105" fill="#A8A8A2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.6">AI PAIR PROGRAMMING</text>
+  <text x="142" y="140" fill="#F2F0E8" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700">I write code with GPT-6 Luna</text>
+  <text x="142" y="170" fill="#D5D4CE" font-family="Arial, Helvetica, sans-serif" font-size="15">Ideas in. Working code out.</text>
+  <path d="M142 193H886" stroke="#E8E6DF" stroke-opacity=".14"/>
+  <text x="142" y="218" fill="#D5D4CE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">I &lt;3 GPT VIBECODE</text>
+</svg>
